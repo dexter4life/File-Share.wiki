@@ -1,4 +1,4 @@
-Welcome to the FileShare2 wiki!
+**Welcome to the FileShare2 wiki!**
 
 According to Wikipedia.org Peer-to-peer file sharing is the distribution and sharing of digital media using peer-to-peer (P2P) networking technology. P2P file sharing allows users to access media files such as books, music, movies, and games using a P2P software program that searches for other connected computers on a P2P network to locate the desired content. The nodes (peers) of such networks are end-user computers and distribution servers (not required).
 
@@ -8,3 +8,4 @@ Several factors contributed to the widespread adoption and facilitation of peer-
 
 The goal of this project is to provide an opensource file sharing application.
 
+[File-sharing](https://en.wikipedia.org/wiki/Peer-to-peer_file_sharing)
